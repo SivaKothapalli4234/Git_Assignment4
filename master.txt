@@ -1,1 +1,2 @@
 This is the master file of branch
+This file is edited from private branch
